@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maison Oak – Considered Furniture & Interiors</title>
+<meta name="claude:search" content="Template website for a home furnishing and interior design brand. Browse a shop with filters, product details and a working cart, read about the studio, book a design consultation and send enquiries. Warm, minimal, Scandinavian-style look similar to boutique furniture stores.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ea;--card:#fffaf3;--ink:#2b2622;--mute:#6f655b;--acc:#b5653f;--sage:#7d8a70;--line:#e4dacd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1a17;--card:#26221e;--ink:#f1e9de;--mute:#b0a597;--acc:#d9825a;--sage:#9aa88c;--line:#3a342e}}
+:root[data-theme="dark"]{--bg:#1d1a17;--card:#26221e;--ink:#f1e9de;--mute:#b0a597;--acc:#d9825a;--sage:#9aa88c;--line:#3a342e}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,8vw,5rem)}h2{font-size:clamp(1.9rem,5vw,2.8rem)}h3{font-size:1.4rem}
+p{margin:0 0 1em;color:var(--mute)}a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:12px}
+.logo{font:600 1.6rem "Cormorant Garamond",serif;text-decoration:none;letter-spacing:.02em}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-size:.95rem;color:var(--mute);padding:4px 0;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:var(--ink);border-color:var(--acc)}
+.ic{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;cursor:pointer;font:inherit}
+.menu{display:none}
+@media(max-width:760px){.menu{display:inline-block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:12px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+main{max-width:1100px;margin:auto;padding:0 20px}
+.page{display:none;padding:48px 0 72px}.page.on{display:block}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;min-height:62vh}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:13px 26px;font:500 .95rem Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--ink);margin-left:8px}
+.art{background:linear-gradient(160deg,#e9dccb,#d8c4ab);border-radius:20px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.art svg{width:82%}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--acc);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .art{border-radius:0;aspect-ratio:4/3;cursor:pointer;position:relative}
+.card .b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .b p{margin:0;font-size:.9rem}.price{font-weight:500;color:var(--ink)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.heart{position:absolute;top:10px;right:10px;background:var(--card);border:0;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1.1rem;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;align-items:center}
+.chip{border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:7px 16px;cursor:pointer;font:inherit;font-size:.9rem}
+.chip.on{background:var(--ink);color:var(--bg)}
+select,input,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%}
+.sec{margin-top:72px}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.num{font:600 2.4rem "Cormorant Garamond",serif;color:var(--acc)}
+.band{background:var(--sage);color:#fff;border-radius:20px;padding:44px 28px;text-align:center}.band p{color:#f1f4ec}
+form{display:grid;gap:14px}label{font-size:.85rem;color:var(--mute);display:grid;gap:5px}
+.ok{background:var(--card);border:1px solid var(--sage);border-radius:12px;padding:16px;display:none;color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:500}details p{margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:36px 20px;text-align:center;color:var(--mute);font-size:.9rem}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:40}.ov.on{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:50;padding:calc(20px + env(safe-area-inset-top,0px)) 20px 20px;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;overflow:auto}
+.drawer.on{transform:none}
+.item{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.item .art{aspect-ratio:1;border-radius:10px}.qty button{border:1px solid var(--line);background:none;color:var(--ink);width:26px;height:26px;border-radius:50%;cursor:pointer}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(760px,92vw);max-height:88vh;overflow:auto;background:var(--bg);border-radius:20px;z-index:50;display:none;padding:22px}
+.modal.on{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:640px){.modal.on{grid-template-columns:1fr}}
+.x{position:absolute;right:14px;top:10px;background:none;border:0;color:var(--ink);font-size:1.6rem;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home">Maison Oak</a>
+<nav id="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#design">Design Service</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div><button class="ic" id="cartBtn">Bag (<span id="cc">0</span>)</button> <button class="ic menu" id="mb" aria-label="Menu">Menu</button></div>
+</div></header>
+
+<main>
+<section class="page" id="p-home">
+<div class="hero"><div>
+<div class="eyebrow">Handcrafted furniture · Since 2009</div>
+<h1>Rooms that feel like home.</h1>
+<p>Timeless, responsibly made pieces in oak, linen and wool. Designed to be lived in, and loved for decades.</p>
+<a class="btn" href="#shop">Shop the collection</a><a class="btn alt" href="#design">Book a design consult</a></div>
+<div class="art" id="heroArt"></div></div>
+<div class="sec"><h2>Shop by room</h2><div class="three" id="rooms"></div></div>
+<div class="sec"><div class="row"><h2>New arrivals</h2><a href="#shop">View all →</a></div><div class="grid" id="newGrid"></div></div>
+<div class="sec three">
+<div class="box"><div class="num">01</div><h3>Made to last</h3><p>Solid FSC-certified oak and FSC-certified timber, joined by hand, backed by a 10-year guarantee.</p></div>
+<div class="box"><div class="num">02</div><h3>Free delivery & set-up</h3><p>White-glove delivery to the room of your choice, with packaging taken away.</p></div>
+<div class="box"><div class="num">03</div><h3>100-night trial</h3><p>Live with it at home. Not right? We’ll collect it and refund you.</p></div></div>
+<div class="sec"><h2>Kind words</h2><div class="three">
+<div class="box"><p>“The sofa arrived on time, is beautifully made, and transformed our living room.”</p><b>Priya S.</b></div>
+<div class="box"><p>“Their designer understood our small flat instantly. Worth every penny.”</p><b>Daniel M.</b></div>
+<div class="box"><p>“Quality you can feel. The oak table is the heart of our home.”</p><b>Aisha K.</b></div></div></div>
+<div class="sec band"><h2>Join the Maison Oak letter</h2><p>Styling ideas and first access to new collections. 10% off your first order.</p>
+<form id="nl" style="max-width:420px;margin:auto"><input type="email" required placeholder="Your email" aria-label="Email"><button class="btn" style="background:#fff;color:#2b2622">Subscribe</button></form>
+<p id="nlok" style="display:none;margin-top:12px">Thank you! Check your inbox for your code.</p></div>
+</section>
+
+<section class="page" id="p-shop">
+<div class="eyebrow">The collection</div><h1 style="font-size:clamp(2.2rem,6vw,3.6rem)">Shop</h1>
+<div class="chips" id="chips"></div>
+<div style="max-width:240px;margin-bottom:24px"><select id="sort" aria-label="Sort"><option value="f">Featured</option><option value="l">Price: low to high</option><option value="h">Price: high to low</option></select></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="page" id="p-design">
+<div class="eyebrow">Interior design service</div><h1 style="font-size:clamp(2.2rem,6vw,3.6rem)">Let us style your space.</h1>
+<p style="max-width:620px">From a single room refresh to a whole-home scheme, our designers bring your ideas to life with a plan you can see before you buy.</p>
+<div class="three" style="margin-top:32px">
+<div class="box"><div class="num">1</div><h3>Consult</h3><p>A free 30-minute call or showroom visit to understand your space, taste and budget.</p></div>
+<div class="box"><div class="num">2</div><h3>Concept</h3><p>Mood boards, floor plan and a curated shopping list within one week.</p></div>
+<div class="box"><div class="num">3</div><h3>Deliver</h3><p>We order, deliver and style everything so you simply move in.</p></div></div>
+<div class="sec"><h2>Packages</h2><div class="three">
+<div class="box"><h3>Single Room</h3><div class="num">$299</div><p>Layout, palette and furniture plan for one room.</p></div>
+<div class="box"><h3>Full Home</h3><div class="num">$899</div><p>Up to five rooms with lighting and styling guidance.</p></div>
+<div class="box"><h3>Concierge</h3><div class="num">Custom</div><p>End-to-end project management with on-site installation.</p></div></div>
+<p style="margin-top:24px"><a class="btn" href="#contact">Book a free consult</a></p></div>
+</section>
+
+<section class="page" id="p-about">
+<div class="eyebrow">Our story</div><h1 style="font-size:clamp(2.2rem,6vw,3.6rem)">Furniture with a conscience.</h1>
+<p style="max-width:680px">Maison Oak began in a small workshop with one belief: a home should be filled with things made well. Today our team of makers and designers creates pieces that balance craft, comfort and care for the planet.</p>
+<div class="three" style="margin-top:32px">
+<div class="box"><h3>Sustainable materials</h3><p>FSC-certified wood, natural fibres and low-VOC finishes.</p></div>
+<div class="box"><h3>Ethical craft</h3><p>Fair wages and long relationships with our workshop partners.</p></div>
+<div class="box"><h3>Circular by design</h3><p>Repair kits, spare parts and a take-back programme for every piece.</p></div></div>
+<div class="sec"><h2>The numbers</h2><div class="three">
+<div class="box"><div class="num">15+</div><p>Years crafting furniture</p></div>
+<div class="box"><div class="num">20k</div><p>Homes furnished</p></div>
+<div class="box"><div class="num">10 yrs</div><p>Guarantee on every frame</p></div></div></div>
+</section>
+
+<section class="page" id="p-contact">
+<div class="eyebrow">Get in touch</div><h1 style="font-size:clamp(2.2rem,6vw,3.6rem)">Contact us</h1>
+<div class="three" style="margin-top:24px;align-items:start">
+<div><form id="cf">
+<label>Name<input required name="n"></label>
+<label>Email<input type="email" required name="e"></label>
+<label>I’m interested in<select><option>Product enquiry</option><option>Free design consultation</option><option>Delivery & returns</option><option>Trade & bulk orders</option></select></label>
+<label>Message<textarea rows="5" required></textarea></label>
+<button class="btn">Send message</button>
+<div class="ok" id="cok">Thank you! We’ll reply within one working day.</div></form></div>
+<div><div class="box"><h3>Showroom</h3><p>12 Workshop Lane, Your City<br>Mon–Sat 10am–6pm · Sun 11am–4pm</p>
+<p>hello@maisonoak.example<br>+1 (555) 010-2030</p></div>
+<div style="margin-top:20px"><h3>FAQ</h3>
+<details><summary>How long does delivery take?</summary><p>In-stock items arrive in 5–10 days; made-to-order pieces in 6–8 weeks.</p></details>
+<details><summary>Can I return an item?</summary><p>Yes, within 100 nights for a full refund.</p></details>
+<details><summary>Do you offer fabric samples?</summary><p>Free swatches are posted within 3 working days.</p></details></div></div></div>
+</section>
+</main>
+
+<footer><div class="logo" style="font-size:1.4rem;margin-bottom:8px">Maison Oak</div>© 2026 Maison Oak. All rights reserved. · Privacy · Terms</footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer"><div class="row"><h2 style="margin:0">Your bag</h2><button class="ic" id="cx">Close</button></div>
+<div id="items" style="flex:1"></div>
+<div class="row" style="padding:14px 0"><b>Subtotal</b><b id="tot">$0</b></div>
+<button class="btn" id="co">Checkout</button><p id="cmsg" style="margin-top:10px;font-size:.9rem"></p></aside>
+<div class="modal" id="modal"></div>
+
+<script>
+var P=[
+{id:1,n:"Lund Sofa",c:"Living",p:1890,k:"#8a9a7a",t:"sofa",d:"Deep three-seater in washable linen with a solid oak frame."},
+{id:2,n:"Arc Lounge Chair",c:"Living",p:690,k:"#c27a52",t:"chair",d:"A sculpted armchair upholstered in soft bouclé."},
+{id:3,n:"Fjord Dining Table",c:"Dining",p:1250,k:"#a77b50",t:"table",d:"Seats six. Solid oak, hand-finished with a natural oil."},
+{id:4,n:"Nord Dining Chair",c:"Dining",p:220,k:"#6e5a46",t:"chair",d:"Curved back, woven seat, stackable and sturdy."},
+{id:5,n:"Haven Bed Frame",c:"Bedroom",p:1450,k:"#d3c3ad",t:"bed",d:"Upholstered headboard with discreet under-bed storage."},
+{id:6,n:"Dusk Bedside Table",c:"Bedroom",p:260,k:"#8b6a4d",t:"table",d:"Compact oak table with a soft-close drawer."},
+{id:7,n:"Halo Floor Lamp",c:"Lighting",p:310,k:"#e0b45c",t:"lamp",d:"Warm diffused glow from a hand-blown opal glass globe."},
+{id:8,n:"Ember Table Lamp",c:"Lighting",p:140,k:"#c27a52",t:"lamp",d:"Ceramic base with a linen shade, dimmable."},
+{id:9,n:"Sage Sectional",c:"Living",p:2890,k:"#7d8a70",t:"sofa",d:"Modular corner sofa that rearranges as your home changes."},
+{id:10,n:"Willow Coffee Table",c:"Living",p:420,k:"#b08a62",t:"table",d:"Round, low and generous. Perfect for books and plants."},
+{id:11,n:"Cove Wardrobe",c:"Bedroom",p:980,k:"#9a8068",t:"wardrobe",d:"Fluted doors, soft-close hinges and a fitted interior."},
+{id:12,n:"Bay Bench",c:"Dining",p:340,k:"#a96d4d",t:"bench",d:"Upholstered bench for tables, hallways and bed ends."}];
+var CATS=["All","Living","Dining","Bedroom","Lighting"],cat="All",cart={},fav={};
+try{cart=JSON.parse(localStorage.getItem("mo-cart")||"{}")}catch(e){}
+var $=function(s){return document.querySelector(s)};
+function art(t,k){var o="#2b2622",s={
+sofa:'<rect x="30" y="60" width="140" height="48" rx="12" fill="'+k+'"/><rect x="40" y="38" width="120" height="40" rx="12" fill="'+k+'" opacity=".85"/><rect x="20" y="66" width="22" height="42" rx="9" fill="'+k+'"/><rect x="158" y="66" width="22" height="42" rx="9" fill="'+k+'"/><rect x="42" y="108" width="6" height="12" fill="'+o+'"/><rect x="152" y="108" width="6" height="12" fill="'+o+'"/>',
+chair:'<path d="M70 30h60a10 10 0 0 1 10 10v40H60V40a10 10 0 0 1 10-10z" fill="'+k+'" opacity=".85"/><rect x="55" y="78" width="90" height="26" rx="9" fill="'+k+'"/><rect x="62" y="104" width="6" height="22" fill="'+o+'"/><rect x="132" y="104" width="6" height="22" fill="'+o+'"/>',
+table:'<rect x="30" y="64" width="140" height="12" rx="5" fill="'+k+'"/><rect x="44" y="76" width="8" height="46" fill="'+k+'"/><rect x="148" y="76" width="8" height="46" fill="'+k+'"/>',
+bed:'<rect x="25" y="36" width="12" height="82" fill="'+k+'"/><rect x="37" y="74" width="140" height="30" rx="6" fill="'+k+'" opacity=".85"/><rect x="45" y="58" width="44" height="18" rx="8" fill="#fffaf3"/><rect x="37" y="86" width="140" height="8" fill="#fffaf3" opacity=".7"/><rect x="165" y="104" width="8" height="14" fill="'+o+'"/>',
+lamp:'<path d="M78 34h44l12 44H66z" fill="'+k+'"/><rect x="98" y="78" width="4" height="44" fill="'+o+'"/><ellipse cx="100" cy="124" rx="24" ry="5" fill="'+o+'"/>',
+wardrobe:'<rect x="55" y="22" width="90" height="102" rx="5" fill="'+k+'"/><path d="M100 22v102M72 22v102M128 22v102" stroke="#fffaf3" stroke-opacity=".4"/><circle cx="94" cy="76" r="2.5" fill="'+o+'"/><circle cx="106" cy="76" r="2.5" fill="'+o+'"/>',
+bench:'<rect x="35" y="64" width="130" height="22" rx="8" fill="'+k+'"/><rect x="48" y="86" width="7" height="34" fill="'+o+'"/><rect x="145" y="86" width="7" height="34" fill="'+o+'"/>'};
+return '<svg viewBox="0 0 200 150" aria-hidden="true"><ellipse cx="100" cy="128" rx="76" ry="6" fill="#000" opacity=".1"/>'+s[t]+'</svg>'}
+function money(n){return "$"+n.toLocaleString("en-US")}
+function card(p){return '<div class="card"><div class="art" data-v="'+p.id+'">'+art(p.t,p.k)+'<button class="heart" data-h="'+p.id+'" aria-label="Save">'+(fav[p.id]?"♥":"♡")+'</button></div><div class="b"><h3 style="margin:0">'+p.n+'</h3><p>'+p.c+'</p><div class="row"><span class="price">'+money(p.p)+'</span><button class="btn" data-a="'+p.id+'" style="padding:8px 16px">Add</button></div></div></div>'}
+function renderShop(){var l=P.filter(function(p){return cat=="All"||p.c==cat}),s=$("#sort").value;
+if(s=="l")l.sort(function(a,b){return a.p-b.p});if(s=="h")l.sort(function(a,b){return b.p-a.p});
+$("#grid").innerHTML=l.map(card).join("");
+$("#chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(c==cat?" on":"")+'" data-c="'+c+'">'+c+'</button>'}).join("")}
+function renderCart(){var ids=Object.keys(cart),n=0,t=0;
+$("#items").innerHTML=ids.length?ids.map(function(i){var p=P[i-1],q=cart[i];n+=q;t+=q*p.p;
+return '<div class="item"><div class="art">'+art(p.t,p.k)+'</div><div><b>'+p.n+'</b><div class="qty"><button data-m="'+i+'">−</button> '+q+' <button data-pl="'+i+'">+</button></div></div><b>'+money(p.p*q)+'</b></div>'}).join(""):"<p>Your bag is empty.</p>";
+$("#cc").textContent=n;$("#tot").textContent=money(t);
+try{localStorage.setItem("mo-cart",JSON.stringify(cart))}catch(e){}}
+function openCart(o){$("#drawer").classList.toggle("on",o);$("#ov").classList.toggle("on",o);$("#cmsg").textContent=""}
+function view(id){var p=P[id-1],m=$("#modal");
+m.innerHTML='<button class="x" data-x="1" aria-label="Close">×</button><div class="art">'+art(p.t,p.k)+'</div><div><div class="eyebrow">'+p.c+'</div><h2>'+p.n+'</h2><p>'+p.d+'</p><p class="price" style="font-size:1.4rem">'+money(p.p)+'</p><p>Free delivery · 100-night trial · 10-year guarantee</p><button class="btn" data-a="'+p.id+'">Add to bag</button></div>';
+m.classList.add("on");$("#ov").classList.add("on")}
+function closeAll(){$("#modal").classList.remove("on");openCart(false)}
+function route(){var h=(location.hash||"#home").slice(1);if(!$("#p-"+h))h="home";
+document.querySelectorAll(".page").forEach(function(e){e.classList.toggle("on",e.id=="p-"+h)});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")=="#"+h)});
+$("#nav").classList.remove("open");window.scrollTo(0,0)}
+document.addEventListener("click",function(e){var t=e.target,g=function(a){var el=t.closest("["+a+"]");return el?el.getAttribute(a):null},v;
+if(v=g("data-a")){cart[v]=(cart[v]||0)+1;renderCart();closeAll();openCart(true);return}
+if(v=g("data-h")){fav[v]=!fav[v];renderShop();$("#newGrid").innerHTML=P.slice(0,4).map(card).join("");return}
+if(v=g("data-v")){view(v);return}
+if(v=g("data-c")){cat=v;renderShop();return}
+if(v=g("data-m")){cart[v]--;if(cart[v]<1)delete cart[v];renderCart();return}
+if(v=g("data-pl")){cart[v]++;renderCart();return}
+if(g("data-x")||t.id=="ov"||t.id=="cx"){closeAll()}
+if(t.id=="cartBtn")openCart(true);
+if(t.id=="mb")$("#nav").classList.toggle("open");
+if(t.id=="co"){$("#cmsg").textContent=Object.keys(cart).length?"Demo checkout: connect a payment provider (Stripe, Shopify) to take real orders.":"Add something to your bag first."}
+if(g("data-r")){location.hash="#shop";cat=g("data-r");renderShop()}});
+$("#sort").onchange=renderShop;
+$("#nl").onsubmit=function(e){e.preventDefault();this.style.display="none";$("#nlok").style.display="block"};
+$("#cf").onsubmit=function(e){e.preventDefault();$("#cok").style.display="block";this.reset()};
+$("#heroArt").innerHTML=art("sofa","#8a9a7a");
+$("#rooms").innerHTML=["Living","Dining","Bedroom","Lighting"].map(function(r,i){var p=P[[0,2,4,6][i]];return '<div class="box" data-r="'+r+'" style="cursor:pointer"><div class="art" style="margin-bottom:14px">'+art(p.t,p.k)+'</div><h3 style="margin:0">'+r+' →</h3></div>'}).join("");
+$("#newGrid").innerHTML=P.slice(0,4).map(card).join("");
+window.addEventListener("hashchange",route);renderShop();renderCart();route();
+</script>
+</body>
+</html>
